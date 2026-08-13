@@ -14,8 +14,7 @@ I build **Machine Learning, NLP, and Full-Stack applications**, with a growing f
 
 <h2>My Social Links</h2>
 
-| [<img src="https://github.com/kavienanj/kavienanj/blob/master/assets/Linkedin.svg" alt="Linkedin Logo" width="32">](www.linkedin.com/in/vimosh-vasanthakumar-072068293) | [<img src="https://github.com/kavienanj/kavienanj/blob/master/assets/Instagram.svg" alt="Instagram Logo" width="32">](https://www.instagram.com//) 
-|:---:|:---:|:---:|:---:|
+[<img src="https://github.com/kavienanj/kavienanj/blob/master/assets/Linkedin.svg" alt="Linkedin Logo" width="32">](www.linkedin.com/in/vimosh-vasanthakumar-072068293) [<img src="https://github.com/kavienanj/kavienanj/blob/master/assets/Instagram.svg" alt="Instagram Logo" width="32">](https://www.instagram.com//) 
 
 <br>
 Checkout my pinned Repos 👇
